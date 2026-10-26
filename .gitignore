@@ -1,0 +1,26 @@
+
+# Pastas temporarias da Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+[Bb]uild/
+[Bb]uilds/
+[Mm]emoryCaptures/
+
+# Configuracoes dos editores
+.vscode/
+.vs/
+.idea/
+
+# Arquivos gerados automaticamente
+*.csproj
+*.sln
+*.suo
+*.user
+*.tmp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
