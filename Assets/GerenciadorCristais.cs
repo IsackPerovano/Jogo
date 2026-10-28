@@ -27,4 +27,9 @@ public class GerenciadorCristais : MonoBehaviour
                 "Cristais: " + quantidadeCristais;
         }
     }
+
+    public int ObterQuantidadeCristais()
+    {
+        return quantidadeCristais;
+    }
 }
