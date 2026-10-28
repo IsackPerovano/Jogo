@@ -99,5 +99,220 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: -6240141037964857523, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7549829266207460093}
+    - targetCorrespondingSourceObject: {fileID: 8499039713070286277, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2752726032883086369}
+    - targetCorrespondingSourceObject: {fileID: 183941419027331009, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3358720049705266702}
+    - targetCorrespondingSourceObject: {fileID: 183941419027331009, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5973857167692082418}
+    - targetCorrespondingSourceObject: {fileID: -6116764478604200094, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5228795163613354544}
+    - targetCorrespondingSourceObject: {fileID: -2841625597355506305, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1387503273703480006}
+    - targetCorrespondingSourceObject: {fileID: -6187838499864803296, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 169405131700610736}
+    - targetCorrespondingSourceObject: {fileID: -4857544799135375597, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4812849858141491271}
+    - targetCorrespondingSourceObject: {fileID: -3245891145538431361, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 832560089224445466}
+    - targetCorrespondingSourceObject: {fileID: -7457207068902545355, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7193775661813603020}
+    - targetCorrespondingSourceObject: {fileID: -3892966027601621415, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4751144264364704128}
   m_SourcePrefab: {fileID: 100100000, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+--- !u!1 &66059110650175225 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -3245891145538431361, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &832560089224445466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 66059110650175225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &760672695239314937 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2841625597355506305, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1387503273703480006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760672695239314937}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &2010750976277317343 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -3892966027601621415, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4751144264364704128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010750976277317343}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &2876763102569680195 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8499039713070286277, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2752726032883086369
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2876763102569680195}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &5376272060591628467 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -7457207068902545355, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7193775661813603020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5376272060591628467}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &5806137060334583623 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 183941419027331009, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3358720049705266702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5806137060334583623}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!114 &5973857167692082418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5806137060334583623}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &7964756574543452053 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -4857544799135375597, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4812849858141491271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7964756574543452053}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &8664528696464457894 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6187838499864803296, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &169405131700610736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8664528696464457894}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &8719554124874678244 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6116764478604200094, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5228795163613354544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8719554124874678244}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade
+--- !u!1 &8896974948034652107 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6240141037964857523, guid: 77861d95d230e8d4484ce398af4ae1ae, type: 3}
+  m_PrefabInstance: {fileID: 5917438926781663366}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7549829266207460093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8896974948034652107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbcd453e4172944c9a8b3b73f5dff49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CogumeloVelocidade

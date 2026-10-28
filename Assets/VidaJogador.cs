@@ -61,7 +61,7 @@ public class VidaJogador : MonoBehaviour
             textoVida.text = "Vida: " + vidaAtual + "/" + vidaMaxima;
     }
 
-    void GameOver()
+    public void GameOver()
     {
         morreu = true;
 

@@ -6,6 +6,8 @@ using UnityEngine.InputSystem;
 public class MovimentoJogador : MonoBehaviour
 {
     public float velocidade = 4f;
+    private float velocidadeNormal;
+    private Coroutine efeitoVelocidade;
     public float velocidadeRotacao = 10f;
     public float alturaPulo = 1.5f;
     public float gravidade = -9.81f;
@@ -16,6 +18,7 @@ public class MovimentoJogador : MonoBehaviour
     void Awake()
     {
         controller = GetComponent<CharacterController>();
+        velocidadeNormal = velocidade;
     }
 
     void Update()
@@ -98,4 +101,31 @@ public class MovimentoJogador : MonoBehaviour
             movimento * Time.deltaTime
         );
     }
+
+    
+    public void AumentarVelocidade()
+    {
+        if (efeitoVelocidade != null)
+            StopCoroutine(efeitoVelocidade);
+
+        efeitoVelocidade = StartCoroutine(
+            VelocidadeTemporaria()
+        );
+    }
+
+    private System.Collections.IEnumerator VelocidadeTemporaria()
+    {
+        velocidade = velocidadeNormal * 1.5f;
+
+        Debug.Log("Velocidade aumentada!");
+
+        yield return new WaitForSeconds(5f);
+
+        velocidade = velocidadeNormal;
+
+        Debug.Log("Velocidade voltou ao normal!");
+
+        efeitoVelocidade = null;
+    }
+
 }
