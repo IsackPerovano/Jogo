@@ -58,7 +58,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: b98e54aa0584e3346a9401d9bc46736b, type: 2}
     - target: {fileID: 919132149155446097, guid: 4f2742e7ba560944f81ef5a276a977f1, type: 3}
       propertyPath: m_Name
-      value: Mushroom_Blue_Giant_01
+      value: Mushroom_Blue_Giant
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -92,7 +92,7 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 1
+  m_Radius: 2
   m_Height: 3.5967815
   m_Direction: 1
   m_Center: {x: 0, y: 1.7983907, z: 0.10717416}

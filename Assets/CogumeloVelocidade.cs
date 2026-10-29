@@ -8,13 +8,19 @@ public class CogumeloVelocidade : MonoBehaviour
         MovimentoJogador jogador =
             outro.GetComponentInParent<MovimentoJogador>();
 
-        if (jogador != null)
+        if (jogador == null)
+            return;
+
+        // Acelera o jogador
+        jogador.AumentarVelocidade();
+
+        // Acelera a música
+        if (MusicaJogo.Instancia != null)
         {
-            jogador.AumentarVelocidade();
-
-            Debug.Log("Cogumelo coletado!");
-
-            Destroy(gameObject);
+            MusicaJogo.Instancia.AcelerarMusica();
         }
+
+        // Remove o cogumelo coletado
+        Destroy(gameObject);
     }
 }
