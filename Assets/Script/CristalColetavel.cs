@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class CristalColetavel : MonoBehaviour
 {
+    public AudioClip somColeta;
+
     private bool coletado = false;
 
     private void OnTriggerEnter(Collider outro)
@@ -21,6 +23,15 @@ public class CristalColetavel : MonoBehaviour
                     "GerenciadorCristais nao encontrado!"
                 );
                 return;
+            }
+
+            if (somColeta != null)
+            {
+                AudioSource.PlayClipAtPoint(
+                    somColeta,
+                    transform.position,
+                    1f
+                );
             }
 
             coletado = true;

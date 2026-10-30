@@ -47,4 +47,17 @@ public class Cronometro : MonoBehaviour
     {
         terminou = true;
     }
+
+    
+
+    public void AdicionarTempo(float segundos)
+    {
+        if (terminou || segundos <= 0f)
+            return;
+
+        tempoRestante += segundos;
+        AtualizarTexto();
+    }
+
+
 }

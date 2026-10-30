@@ -19,7 +19,6 @@ public class MusicaJogo : MonoBehaviour
         }
 
         Instancia = this;
-
         DontDestroyOnLoad(gameObject);
 
         musica = GetComponent<AudioSource>();
@@ -28,15 +27,29 @@ public class MusicaJogo : MonoBehaviour
 
     public void AcelerarMusica()
     {
-        if (efeitoAtual != null)
-            StopCoroutine(efeitoAtual);
-
-        efeitoAtual = StartCoroutine(EfeitoVelocidade());
+        AlterarVelocidadeMusica(1.5f);
     }
 
-    private IEnumerator EfeitoVelocidade()
+    public void DesacelerarMusica()
     {
-        musica.pitch = 1.5f;
+        AlterarVelocidadeMusica(0.5f);
+    }
+
+    private void AlterarVelocidadeMusica(float multiplicador)
+    {
+        if (efeitoAtual != null)
+        {
+            StopCoroutine(efeitoAtual);
+        }
+
+        efeitoAtual = StartCoroutine(
+            EfeitoVelocidade(multiplicador)
+        );
+    }
+
+    private IEnumerator EfeitoVelocidade(float multiplicador)
+    {
+        musica.pitch = multiplicador;
 
         yield return new WaitForSeconds(5f);
 

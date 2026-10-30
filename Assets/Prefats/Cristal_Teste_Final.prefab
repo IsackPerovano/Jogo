@@ -84,6 +84,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b7e1b9b421ecec448bf6351952f89b29, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CristalColetavel
+  somColeta: {fileID: 8300000, guid: 5a6410956342b824c9fd0ce1a8118f69, type: 3}
 --- !u!135 &7922681918380668498
 SphereCollider:
   m_ObjectHideFlags: 0

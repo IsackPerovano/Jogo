@@ -105,3 +105,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bce7ff5d6079dda46a6e5a0ca2e485a1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CoracaoColetavel
+  somColeta: {fileID: 8300000, guid: 6e2d1f4d943ffcb47b29ad95954fe0dc, type: 3}
