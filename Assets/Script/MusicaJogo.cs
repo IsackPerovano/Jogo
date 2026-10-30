@@ -25,6 +25,34 @@ public class MusicaJogo : MonoBehaviour
         musica.pitch = 1f;
     }
 
+    public void IniciarMusica()
+    {
+        if (efeitoAtual != null)
+        {
+            StopCoroutine(efeitoAtual);
+            efeitoAtual = null;
+        }
+
+        musica.pitch = 1f;
+
+        if (!musica.isPlaying)
+        {
+            musica.Play();
+        }
+    }
+
+    public void PararMusica()
+    {
+        if (efeitoAtual != null)
+        {
+            StopCoroutine(efeitoAtual);
+            efeitoAtual = null;
+        }
+
+        musica.Stop();
+        musica.pitch = 1f;
+    }
+
     public void AcelerarMusica()
     {
         AlterarVelocidadeMusica(1.5f);

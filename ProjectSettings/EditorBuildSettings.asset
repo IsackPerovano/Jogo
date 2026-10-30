@@ -6,10 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 0
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Aletheia/Scene/InteriorPack.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/Fase1_Floresta.unity
+    path: Assets/Scenes/MenuInicial.unity
+    guid: 382f570d610b8644fb0f70d2dbf05570
+  - enabled: 1
+    path: Assets/Scenes/Fase1.unity
     guid: 77f322a4d0ac43f42a4a4c9e5f93dd42
   - enabled: 1
     path: Assets/Scenes/Fase2.unity
