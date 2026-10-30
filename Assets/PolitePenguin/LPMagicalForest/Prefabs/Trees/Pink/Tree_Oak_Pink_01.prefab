@@ -54,7 +54,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: b98e54aa0584e3346a9401d9bc46736b, type: 2}
     - target: {fileID: 919132149155446097, guid: 9efa0f4a20c75c34da8d52545bd4374b, type: 3}
       propertyPath: m_Name
-      value: Tree_Oak_Pink
+      value: Tree_Oak_Pink_01
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -91,7 +91,7 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 3.6894958
+  m_Radius: 2.07
   m_Height: 7.3789916
   m_Direction: 1
   m_Center: {x: 0.07626557, y: 5.904483, z: -0.284966}

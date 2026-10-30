@@ -23,8 +23,7 @@ public class GerenciadorCristais : MonoBehaviour
     {
         if (textoCristais != null)
         {
-            textoCristais.text =
-                "Cristais: " + quantidadeCristais;
+            textoCristais.text = quantidadeCristais + " / 5" ;
         }
     }
 
